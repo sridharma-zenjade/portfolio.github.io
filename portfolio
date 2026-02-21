@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sri Dharma Sastha | Automation Engineer</title>
+<style>
+body {font-family: Arial; margin:0; background:#f4f4f4;}
+header {background:#0a192f; color:white; padding:30px; text-align:center;}
+section {padding:40px;}
+h2 {color:#0a192f;}
+.card {background:white; padding:20px; margin:20px 0; border-radius:10px; box-shadow:0 5px 10px rgba(0,0,0,0.1);}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Sri Dharma Sastha V</h1>
+<p>Embedded Systems & Automation Enthusiast</p>
+</header>
+
+<section>
+<h2>About Me</h2>
+<p>Passionate Automation and IoT developer with hands-on experience in Arduino, 8051 and PCB Design.</p>
+</section>
+
+<section>
+<h2>Projects</h2>
+
+<div class="card">
+<h3>Borewell Child Rescue System</h3>
+<p>IoT based rescue monitoring system using Arduino.</p>
+</div>
+
+<div class="card">
+<h3>Voice Controlled Home Automation</h3>
+<p>Bluetooth/WiFi based home control system using relays.</p>
+</div>
+
+</section>
+
+<section>
+<h2>Skills</h2>
+<p>Arduino | Embedded C | Proteus | KEIL | IoT | PCB Design</p>
+</section>
+
+<section>
+<h2>Contact</h2>
+<p>Email: yourmail@gmail.com</p>
+</section>
+
+</body>
+</html>
